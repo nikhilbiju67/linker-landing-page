@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 14:09:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 15:09:40 +0000</lastBuildDate>
+    <item>
+      <title>The 12 best free school extensions for Chrome</title>
+      <link>https://linkker.space/blog/school-extensions</link>
+      <guid isPermaLink="true">https://linkker.space/blog/school-extensions</guid>
+      <pubDate>Sat, 21 Nov 2026 13:00:00 +0000</pubDate>
+      <description>Find Chrome extensions for homework, assigned reading, and research, with what each one does for free and what to check on a school Chromebook.</description>
+      <enclosure url="https://linkker.space/blog/assets/school-extensions.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>How to organize bookmarks in Chrome with 7 free tools</title>
       <link>https://linkker.space/blog/how-to-organize-bookmarks-in-chrome</link>
