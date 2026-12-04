@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:22:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:49:08 +0000</lastBuildDate>
+    <item>
+      <title>The 9 best free AI tools for image generation</title>
+      <link>https://linkker.space/blog/best-ai-tools-for-image-generation</link>
+      <guid isPermaLink="true">https://linkker.space/blog/best-ai-tools-for-image-generation</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Make AI images for free and see which tools require an account, cap your edits, add a watermark, or make your work public.</description>
+      <enclosure url="https://linkker.space/blog/assets/best-ai-tools-for-image-generation.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>9 free websites like Pinterest for inspiration and boards</title>
       <link>https://linkker.space/blog/websites-like-pinterest</link>
@@ -318,14 +326,6 @@
       <pubDate>Thu, 15 Oct 2026 13:00:00 +0000</pubDate>
       <description>Find free help with citations, confusing graphs, research papers, project visuals, and getting started on assignments—with each site&#x27;s catch explained.</description>
       <enclosure url="https://linkker.space/blog/assets/useful-websites-for-students.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>12 best free websites for portfolios</title>
-      <link>https://linkker.space/blog/best-free-websites-for-portfolios</link>
-      <guid isPermaLink="true">https://linkker.space/blog/best-free-websites-for-portfolios</guid>
-      <pubDate>Mon, 12 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Find a place to publish your work without paying, with clear explanations of each tool’s strengths, branding, publishing limits, and other catches.</description>
-      <enclosure url="https://linkker.space/blog/assets/best-free-websites-for-portfolios.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
