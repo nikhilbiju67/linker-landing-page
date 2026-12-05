@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:49:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:59:19 +0000</lastBuildDate>
+    <item>
+      <title>The 10 best free AI humanizer tools for natural writing</title>
+      <link>https://linkker.space/blog/free-ai-humanizer</link>
+      <guid isPermaLink="true">https://linkker.space/blog/free-ai-humanizer</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Find a tool to fix stiff AI drafts, compare rewrites, or edit one sentence at a time, with the free limits and sign-up requirements explained.</description>
+      <enclosure url="https://linkker.space/blog/assets/free-ai-humanizer.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>The 9 best free AI tools for image generation</title>
       <link>https://linkker.space/blog/best-ai-tools-for-image-generation</link>
@@ -318,14 +326,6 @@
       <pubDate>Fri, 16 Oct 2026 13:00:00 +0000</pubDate>
       <description>Find useful video editors, AI presenters, and local video generators, with clear explanations of watermarks, usage caps, and hardware requirements.</description>
       <enclosure url="https://linkker.space/blog/assets/free-ai-tools-for-video-creation.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>11 useful websites for students that solve specific study problems</title>
-      <link>https://linkker.space/blog/useful-websites-for-students</link>
-      <guid isPermaLink="true">https://linkker.space/blog/useful-websites-for-students</guid>
-      <pubDate>Thu, 15 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Find free help with citations, confusing graphs, research papers, project visuals, and getting started on assignments—with each site&#x27;s catch explained.</description>
-      <enclosure url="https://linkker.space/blog/assets/useful-websites-for-students.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
