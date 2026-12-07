@@ -11,6 +11,7 @@
 ## Articles
 Hand-picked lists of free websites and tools. Each page opens with quick picks, then one honest card per site.
 
+- [9 free alternatives to Photoshop for layers, RAW, and more](https://linkker.space/blog/free-alternative-to-photoshop): Find a free editor for layered PSDs, photo retouching, RAW files, or digital painting, and see what each one gives up.
 - [8 free online tools to edit a PDF](https://linkker.space/blog/free-online-tool-to-edit-pdf): Find a browser editor to fix a typo, fill a form, or rearrange pages, with the free download limits and sign-up requirements for each tool.
 - [The 10 best free AI humanizer tools for natural writing](https://linkker.space/blog/free-ai-humanizer): Find a tool to fix stiff AI drafts, compare rewrites, or edit one sentence at a time, with the free limits and sign-up requirements explained.
 - [The 9 best free AI tools for image generation](https://linkker.space/blog/best-ai-tools-for-image-generation): Make AI images for free and see which tools require an account, cap your edits, add a watermark, or make your work public.
