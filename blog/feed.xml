@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:30:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:17:14 +0000</lastBuildDate>
+    <item>
+      <title>The 11 best free websites for clipping videos</title>
+      <link>https://linkker.space/blog/best-free-websites-for-clipping</link>
+      <guid isPermaLink="true">https://linkker.space/blog/best-free-websites-for-clipping</guid>
+      <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Cut a video to exact timestamps or let AI find the highlights, with free export limits, watermarks, and sign-up requirements explained.</description>
+      <enclosure url="https://linkker.space/blog/assets/best-free-websites-for-clipping.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>9 free alternatives to Photoshop for layers, RAW, and more</title>
       <link>https://linkker.space/blog/free-alternative-to-photoshop</link>
@@ -318,14 +326,6 @@
       <pubDate>Mon, 19 Oct 2026 13:00:00 +0000</pubDate>
       <description>Create illustrations, posters, backgrounds, and visual ideas with tools that offer ongoing free access, with clear notes on limits, privacy, and downloads.</description>
       <enclosure url="https://linkker.space/blog/assets/best-free-ai-image-generator.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The 8 best free AI tools for video editing</title>
-      <link>https://linkker.space/blog/best-ai-tools-for-video-editing-free</link>
-      <guid isPermaLink="true">https://linkker.space/blog/best-ai-tools-for-video-editing-free</guid>
-      <pubDate>Sun, 18 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Find editors that actually let you finish a video for free, with clear details on captions, automatic cuts, watermarks, and export limits.</description>
-      <enclosure url="https://linkker.space/blog/assets/best-ai-tools-for-video-editing-free.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
