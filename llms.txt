@@ -11,6 +11,7 @@
 ## Articles
 Hand-picked lists of free websites and tools. Each page opens with quick picks, then one honest card per site.
 
+- [11 best sites for free articles for blogs you can republish](https://linkker.space/blog/free-articles-for-blogs): Find ready-to-publish stories from reputable sources, with plain-English rules for credits, edits, images, and ads.
 - [The 11 best free tools for vibe coding](https://linkker.space/blog/best-free-tools-for-vibe-coding): Build an app from a prompt or edit an existing codebase with AI, with the real free-plan limits for each tool spelled out.
 - [The 11 best free websites for clipping videos](https://linkker.space/blog/best-free-websites-for-clipping): Cut a video to exact timestamps or let AI find the highlights, with free export limits, watermarks, and sign-up requirements explained.
 - [9 free alternatives to Photoshop for layers, RAW, and more](https://linkker.space/blog/free-alternative-to-photoshop): Find a free editor for layered PSDs, photo retouching, RAW files, or digital painting, and see what each one gives up.

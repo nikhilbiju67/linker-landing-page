@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:40:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:10:12 +0000</lastBuildDate>
+    <item>
+      <title>11 best sites for free articles for blogs you can republish</title>
+      <link>https://linkker.space/blog/free-articles-for-blogs</link>
+      <guid isPermaLink="true">https://linkker.space/blog/free-articles-for-blogs</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Find ready-to-publish stories from reputable sources, with plain-English rules for credits, edits, images, and ads.</description>
+      <enclosure url="https://linkker.space/blog/assets/free-articles-for-blogs.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>The 11 best free tools for vibe coding</title>
       <link>https://linkker.space/blog/best-free-tools-for-vibe-coding</link>
@@ -318,14 +326,6 @@
       <pubDate>Wed, 21 Oct 2026 13:00:00 +0000</pubDate>
       <description>Make transparent PNGs with six browser tools, with clear explanations of resolution limits, commercial-use restrictions, and other catches.</description>
       <enclosure url="https://linkker.space/blog/assets/free-online-tool-to-remove-background-from-image.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>The 8 best free AI video generators for clips, explainers, and talking</title>
-      <link>https://linkker.space/blog/best-free-ai-video-generator</link>
-      <guid isPermaLink="true">https://linkker.space/blog/best-free-ai-video-generator</guid>
-      <pubDate>Tue, 20 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Compare tools with ongoing free access, see which actually generate footage, and understand the limits before spending time on a video.</description>
-      <enclosure url="https://linkker.space/blog/assets/best-free-ai-video-generator.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
