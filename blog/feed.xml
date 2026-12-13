@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:19:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:46:38 +0000</lastBuildDate>
+    <item>
+      <title>12 best free portfolio website builders and hosts</title>
+      <link>https://linkker.space/blog/free-portfolio-website</link>
+      <guid isPermaLink="true">https://linkker.space/blog/free-portfolio-website</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Find a place to publish your work for free, with clear limits on branding, page counts, and custom domains.</description>
+      <enclosure url="https://linkker.space/blog/assets/free-portfolio-website.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>10 best sites for free to use articles you can republish</title>
       <link>https://linkker.space/blog/free-to-use-articles</link>
@@ -318,14 +326,6 @@
       <pubDate>Sun, 25 Oct 2026 13:00:00 +0000</pubDate>
       <description>Build a free study toolkit for planning assignments, finding papers, managing tabs, reviewing lectures, and proofreading, with each extension’s limits explained</description>
       <enclosure url="https://linkker.space/blog/assets/best-chrome-extensions-for-students.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>8 free alternatives to Microsoft Word for documents, reports, and DOCX</title>
-      <link>https://linkker.space/blog/free-alternative-to-microsoft-word</link>
-      <guid isPermaLink="true">https://linkker.space/blog/free-alternative-to-microsoft-word</guid>
-      <pubDate>Sat, 24 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Compare free word processors for offline writing, shared drafts, and editing Word files, with the account requirements and limitations explained.</description>
-      <enclosure url="https://linkker.space/blog/assets/free-alternative-to-microsoft-word.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
