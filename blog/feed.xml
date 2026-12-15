@@ -6,7 +6,15 @@
     <atom:link href="https://linkker.space/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Hand-picked free websites and AI tools, and smarter ways to save the links that matter.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:28:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:06:35 +0000</lastBuildDate>
+    <item>
+      <title>11 cool websites with designs you can explore for free</title>
+      <link>https://linkker.space/blog/cool-websites-designs</link>
+      <guid isPermaLink="true">https://linkker.space/blog/cool-websites-designs</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Drive through a designer’s portfolio, take apart a virtual watch, and find fresh ideas for everything from website menus to typography.</description>
+      <enclosure url="https://linkker.space/blog/assets/cool-websites-designs.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>10 free alternatives to ClipGoat for turning videos into shorts</title>
       <link>https://linkker.space/blog/clipgoat-free-alternative</link>
@@ -318,14 +326,6 @@
       <pubDate>Tue, 27 Oct 2026 13:00:00 +0000</pubDate>
       <description>Compare practical project trackers for solo work and small teams, with clear limits on collaborators, projects, storage, and planning features.</description>
       <enclosure url="https://linkker.space/blog/assets/best-free-tools-for-project-management.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>8 free alternatives to ChatGPT, with the catch for each</title>
-      <link>https://linkker.space/blog/alternative-to-chatgpt</link>
-      <guid isPermaLink="true">https://linkker.space/blog/alternative-to-chatgpt</guid>
-      <pubDate>Mon, 26 Oct 2026 13:00:00 +0000</pubDate>
-      <description>Compare free AI assistants for writing, research, coding, and studying, with clear limits on accounts, usage, and features.</description>
-      <enclosure url="https://linkker.space/blog/assets/alternative-to-chatgpt.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
